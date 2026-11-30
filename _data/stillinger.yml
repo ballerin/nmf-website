@@ -11,6 +11,14 @@
 #   url: "https://www.jobbnorge.no/..."
 #   contact: "Name, e-mail"  # optional
 
+- id: "NO-0691"
+  title: "Universitetslektor i matematikkdidaktikk/matematikk"
+  level: "faculty"
+  institution: "Universitetet i Sørøst-Norge"
+  department: "Institutt for matematikk og naturfag"
+  deadline: "2027-01-08"
+  url: "https://www.jobbnorge.no/ledige-stillinger/stilling/312607"
+
 - id: "NO-0690"
   title: "Stipendiat i rein matematikk"
   level: "phd"
