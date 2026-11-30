@@ -1,7 +1,7 @@
 ---
 layout: nyheter_template
 title: "Århundrets gjennombrudd - 250 000 sider med KI?"
-date: 2026-11-20 12:00:00 +0100
+date: 2026-11-30 12:00:00 +0100
 categories: [nyheter]
 author: NMF
 image: "/assets/images/nmf-bare-logo.svg"
