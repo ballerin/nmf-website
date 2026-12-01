@@ -4,10 +4,10 @@ title: "Århundrets gjennombrudd - 250 000 sider med KI?"
 date: 2026-11-30 12:00:00 +0100
 categories: [nyheter]
 author: NMF
-image: "/assets/images/nmf-bare-logo.svg"
+image: "/assets/nyheter/2026-11-30-Arhundrets-gjennombrudd-KI/Riemann-hypothesis_2026.png"
 image-background: "white"
-hero-zoom: 0.5
-card-zoom: 0.7
+hero-zoom: 0.99
+card-zoom: 0.99
 ---
 
 Århundrets gjennombrudd - 250 000 sider med KI?
