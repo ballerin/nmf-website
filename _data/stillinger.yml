@@ -11,6 +11,14 @@
 #   url: "https://www.jobbnorge.no/..."
 #   contact: "Name, e-mail"  # optional
 
+- id: "NO-0692"
+  title: "Postdoktor innen kvanteinformasjonsteori og feiltolerant kvanteberegning (FTQC) i Bergen"
+  level: "postdoc"
+  institution: "Simula UiB"
+  department: "Department of Mathematics"
+  deadline: "2026-12-09"
+  url: "https://arbeidsplassen.nav.no/stillinger/stilling/8547c20f-2230-4357-871b-4109b61c3fb7"
+
 - id: "NO-0691"
   title: "Universitetslektor i matematikkdidaktikk/matematikk"
   level: "faculty"
