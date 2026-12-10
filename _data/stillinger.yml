@@ -11,6 +11,14 @@
 #   url: "https://www.jobbnorge.no/..."
 #   contact: "Name, e-mail"  # optional
 
+- id: "NO-0693"
+  title: "Vikariat som førsteamanuensis/ førstelektor / universitetslektor i matematikk"
+  level: "faculty"
+  institution: "OsloMet - storbyuniversitetet"
+  department: "Fakultet for lærerutdanning og internasjonale studier"
+  deadline: "2027-01-04"
+  url: "https://www.jobbnorge.no/ledige-stillinger/stilling/310806"
+
 - id: "NO-0692"
   title: "Postdoktor innen kvanteinformasjonsteori og feiltolerant kvanteberegning (FTQC) i Bergen"
   level: "postdoc"
