@@ -5,9 +5,9 @@ date: 2026-11-30 12:00:00 +0100
 categories: [nyheter]
 author: NMF
 image: "/assets/nyheter/2026-11-30-Arhundrets-gjennombrudd-KI/Riemann-hypothesis_2026.png"
-image-background: "white"
-hero-zoom: 0.99
-card-zoom: 0.99
+image-focus: "50% 5%"
+card-fit: contain
+image-background: "#020e19"
 ---
 
 Århundrets gjennombrudd - 250 000 sider med KI?

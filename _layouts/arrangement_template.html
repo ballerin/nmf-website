@@ -3,9 +3,9 @@ layout: default
 ---
 <!-- FRONT MATTER FIELDS: Required: layout, title, date, categories.
      Optional: author, image, start-date, end-date,
-     hero-zoom, hero-shift, card-zoom, card-shift, image-background.
-     hero-zoom/hero-shift frame the image in this page's hero; card-zoom/card-shift
-     frame it in the cards that link here. See _includes/hero_style.html. -->
+     image-focus, image-zoom, image-fit, image-background.
+     image-focus/image-zoom frame the image in this page's hero and in the cards that link here;
+     hero-*/card-* variants override them for one place. See _includes/image_frame.html. -->
 {% assign start_date = page.start_date | default: page.start-date | default: page.date %}
 {% assign end_date = page.end_date | default: page.end-date | default: start_date %}
 {% capture start_label %}{% include date_nb.html date=start_date %}{% endcapture %}

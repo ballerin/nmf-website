@@ -9,8 +9,8 @@ language: en
 citation: "her exceptionally deep and broad contributions to probability theory, especially for her work on random surfaces and quantum gravity in two dimensions."
 citation_translation: "hennes eksepsjonelt dype og brede bidrag til sannsynlighetsteori, særlig for hennes arbeid med tilfeldige flater og kvantegravitasjon i to dimensjoner."
 image: "/assets/images/viggo-brun-prisen/viggo-brun-prisen-wide-blue.svg"
+image-fit: contain
 image-background: "#cfd9c9"
-card-zoom: 0.8
 ---
 
 Nina Holden (born 1986) is a Norwegian mathematician with MSc from the University of Oslo in 2010 and PhD from the Massachusetts Institute of Technology in 2018. She is currently a Post-Doc at ETH Zürich and has accepted a position as Associate Professor at the Courant Institute of Mathematical Sciences, New York University, starting in fall 2022. In 2021 Nina Holden was honored with the Maryam Mirzakhani New Frontiers Prize.

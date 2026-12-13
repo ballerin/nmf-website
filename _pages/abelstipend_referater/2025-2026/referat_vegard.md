@@ -4,6 +4,7 @@ layout: generic_post
 title: "Referat Abelstipend 2025-2026"
 author: "Vegard Ingemann Hansen (UiB)"
 image: "/assets/images/abelstipend/vegard_ingemann_hansen.jpg"
+image-focus: "50% 43%"
 ---
 
 # Rapport fra forskningsopphold i Finland – november 2025

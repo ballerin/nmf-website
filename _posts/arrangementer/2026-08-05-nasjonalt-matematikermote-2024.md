@@ -7,6 +7,7 @@ end-date: 2024-09-13
 categories: [arrangement]
 author: "NMF"
 image: "/assets/arrangementer/2026-08-05-nasjonalt-matematikermote-2024/Oslo_2024.jpeg"
+image-focus: "50% 55%"
 ---
 
 Det tredje nasjonale matematikermøtet avholdes i Oslo  **12.-13. september 2024** i Oslo, ved **Soria Moria hotell**.

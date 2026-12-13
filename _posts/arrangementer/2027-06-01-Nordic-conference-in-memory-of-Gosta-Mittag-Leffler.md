@@ -7,8 +7,7 @@ end-date: 2027-06-04
 author: "NMF"
 categories: [arrangement]
 image: "/assets/arrangementer/2027-06-01-Nordic-conference-in-memory-of-Gosta-Mittag-Leffler/Gosta-Mittag-Leffer.jpg"
-hero-zoom: 0.95
-card-zoom: 1
+image-focus: "50% 36%"
 ---
 
 In 2027, it will be one hundred years since Gösta Mittag-Leffler passed away. To commemorate his passing, Institut Mittag-Leffler is organizing a general Nordic conference on mathematics from noon Tuesday June 1 to noon Friday June 4, 2027. In order to increase the interaction between PhD/postdoc level mathematicians in the Nordic countries, Institut Mittag-Leffler will provide funding for up to 40 PhD students/postdocs in the Nordic countries who want to speak in the PhD/postdoc part of the conference or attend the conference.

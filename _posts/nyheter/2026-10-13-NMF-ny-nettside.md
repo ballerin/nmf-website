@@ -5,9 +5,8 @@ date: 2026-10-13 12:00:00 +0100
 categories: [nyheter]
 author: NMF
 image: "/assets/images/nmf-bare-logo.svg"
+image-fit: contain
 image-background: "white"
-hero-zoom: 0.5
-card-zoom: 0.7
 ---
 
 Vi er glade for å kunne annonsere at Norsk Matematisk Forening nå har lansert en ny nettside. Den nye siden skal gjøre det enklere å finne informasjon om foreningen, arrangementer, medlemskap og andre aktiviteter i det matematiske miljøet.

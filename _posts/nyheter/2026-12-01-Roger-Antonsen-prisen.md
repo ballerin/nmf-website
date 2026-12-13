@@ -5,9 +5,8 @@ date: 2026-12-01 12:00:00 +0100
 categories: [nyheter]
 author: NMF
 image: "/assets/nyheter/2026-12-01-Roger-Antonsen-prisen/RogerAntonsen.jpg"
+image-focus: "50% 45%"
 image-background: "white"
-hero-zoom: 0.99
-card-zoom: 0.99
 ---
 
 [Roger Antonsen-prisen](https://www.ams.org/prizes-awards/paview.cgi?parent_id=68) hedrer arbeid innen matematisk illustrasjon som avdekker og belyser matematiske ideer på en innsiktsfull, leken eller dyptpløyende måte. Prisen deles ut årlig til forskere på alle karrieretrinn – enten de er i starten, midt i eller sent i sin akademiske karriere.

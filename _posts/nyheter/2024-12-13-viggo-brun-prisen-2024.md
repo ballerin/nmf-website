@@ -9,8 +9,8 @@ laureate: "Jørgen Vold Rennemo"
 citation: "hans fremragende bidrag til teorien og anvendelsene av deriverte kategorier i algebraisk geometri, spesielt for løsningen til “Crepant Resolution”–formodningen i Donaldson–Thomas teori, for introduseringen av ‘hori-mologisk dualitet’, for et nytt bevis av Torelli-teoremet for kubiske firfoldigheter og for konstruksjonen av de første eksemplene av Fano-varieteter med torsjon i den tredje kohomologigruppen."
 citation_translation: "his outstanding contributions to the theory and applications of derived categories in algebraic geometry, especially for the solution of the “Crepant Resolution” conjecture in Donaldson–Thomas theory, for the introduction of ‘Hori-mological duality’, for a new proof of the Torelli theorem for cubic fourfolds, and for the construction of the first examples of Fano varieties with torsion in the third cohomology group."
 image: "/assets/images/viggo-brun-prisen/viggo-brun-prisen-wide-blue.svg"
+image-fit: contain
 image-background: "#cfd9c9"
-card-zoom: 0.8
 ---
 
 Jørgen Vold Rennemo (f.dt 1989) er en norsk matematiker med mastergrad fra Universitetet i Oslo i 2010 og doktorgrad fra Imperial College, London, i 2015. Etterpå var postdoktor ved Universitetet i Oxford fra 2015 til 2017. I 2017 kom han til Universitetet i Oslo, f.rst som postdoktor og fra 2021 som førsteamanuensis.

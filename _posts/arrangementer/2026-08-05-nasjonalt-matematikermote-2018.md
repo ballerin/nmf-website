@@ -6,6 +6,7 @@ end-date: 2018-09-14
 categories: [arrangement]
 author: "NMF"
 image: "/assets/arrangementer/2026-08-05-nasjonalt-matematikermote-2018/Bergen_2018.jpg"
+image-focus: "50% 40%"
 ---
 
 Det første nasjonale matematikermøtet avholdes i Bergen  **13.-14. september 2018** i Bergen, ved **Radisson Blu Royal Hotel**.

@@ -9,8 +9,8 @@ laureate: "Rune Gjøringbø Haugseng"
 citation: "hans banebrytende bidrag til teorien for høyere kategorier, med anvendelser i blant annet kvantefeltteori, representasjonsteori, algebraisk geometri og geometrisk topologi, og for å ha utviklet høyere Morita-teori og berikede \\(\\infty\\)-kategorier."
 citation_translation: "his groundbreaking contributions to the theory of higher categories, with applications in, among other areas, quantum field theory, representation theory, algebraic geometry and geometric topology, and for developing higher Morita theory and enriched \\(\\infty\\)-categories."
 image: "/assets/images/viggo-brun-prisen/viggo-brun-prisen-wide-blue.svg"
+image-fit: contain
 image-background: "#cfd9c9"
-card-zoom: 0.8
 ---
 
 Rune Haugseng (født 1984) er en norsk matematiker med bachelor- og master-utdanning fra Cambridge University og med ph.d. fra Massachusetts Institute of Technology i 2013, der han hadde Haynes Miller som veileder. Han har vært ansatt som postdoktor ved Max Planck Institute for Mathematics i Bonn og ved Københavns Universitet. Høsten 2019 tiltrer han som førsteamanuensis ved NTNU.

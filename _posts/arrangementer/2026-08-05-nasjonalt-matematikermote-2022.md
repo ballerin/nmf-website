@@ -7,6 +7,7 @@ end-date: 2024-09-2
 categories: [arrangement]
 author: "NMF"
 image: "/assets/arrangementer/2026-08-05-nasjonalt-matematikermote-2022/Tromsø_2022.jpg"
+image-focus: "60% 45%"
 ---
 
 Det andree nasjonalt matematikermøtet avholdes i Tromsø  **1.-2. september 2022** i Tromsø.

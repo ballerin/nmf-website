@@ -1,30 +1,21 @@
 {%- comment -%}
-  The <img> inside a card, with the optional framing modifiers applied.
+  The <img> inside a card, with the optional framing applied.
   Shared by news_card.html, event_card.html and infomat_card.html.
 
   Parameters:
-    post   (required) the post whose image and modifiers to use.
-    zoom   scale factor, overriding the post's own "card-zoom".
-    shift  vertical offset in pixels, overriding the post's own "card-shift".
+    post   (required) the post whose image and framing to use.
+    focus, zoom  optional overrides of the post's own front matter.
 
-  Front matter read off that post:
-    image       the card image.
-    card-zoom   scale factor. 1, the default, covers the card exactly. Above 1
-                zooms in. Below 1 also switches the image to "contain", so the
-                whole of it shows, smaller — that is the logo case.
-    card-shift  vertical offset in pixels. 0 is the default; a positive number
-                moves the image down and so reveals more of its top edge.
+  Front matter read off that post (see image_frame.html for the details):
+    image                  the card image.
+    image-focus/image-zoom the framing, shared with the hero.
+    card-focus/card-zoom   override the shared framing for the card alone.
+    image-fit: contain     show the whole picture with padding (logos);
+                           card-fit overrides it for the card alone.
 
-  The shift moves the image within the card rather than moving the card, so it
-  pans across whatever the image overflows by; pushed past that, the card's
-  background color shows along the edge.
+  The image always fills the card. The card's background color shows only in
+  contain mode, or through a transparent image.
 {%- endcomment -%}
-{%- assign card_zoom = include.zoom | default: include.post["card-zoom"] -%}
-{%- assign card_shift = include.shift | default: include.post["card-shift"] -%}
-{%- assign contained = false -%}
-{%- if card_zoom -%}{%- assign z = card_zoom | plus: 0 -%}{%- if z < 1 -%}{%- assign contained = true -%}{%- endif -%}{%- endif -%}
-{%- capture card_style -%}
-  {%- if card_zoom %}--card-zoom:{{ card_zoom }};{% endif -%}
-  {%- if card_shift %}--card-shift:{{ card_shift }}px;{% endif -%}
-{%- endcapture -%}
-<img src="{{ include.post.image }}"{% if contained %} class="is-contained"{% endif %} alt="{{ include.post.title }}" loading="lazy"{% if card_style != "" %} style="{{ card_style }}"{% endif %} />
+{%- assign fit = include.post['card-fit'] | default: include.post['image-fit'] -%}
+{%- capture frame -%}{% include image_frame.html post=include.post prefix="card" focus=include.focus zoom=include.zoom %}{%- endcapture -%}
+<img src="{{ include.post.image }}"{% if fit == 'contain' %} class="is-contained"{% endif %} alt="{{ include.post.title }}" loading="lazy"{% if frame != "" %} style="{{ frame }}"{% endif %} />

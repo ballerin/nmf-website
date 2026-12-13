@@ -352,23 +352,30 @@ h1, h2, h3, h4, h5 { font-family: 'Poppins', sans-serif; margin-bottom: 0; }
 	   that leaves the header's edges uncovered; brand color otherwise. */
 	background-color: var(--hero-background, var(--nmf-primary));
 }
-/* By default the image covers the header exactly, centred. The shift moves the
-   image *within* that frame via object-position, so panning reveals more of the
-   image's other edge instead of sliding a frame-sized block off and exposing the
-   background. Zoom then scales the whole thing, with the header clipping it.
-   Below zoom 1 the image is switched to contain by _includes/hero_image.html,
-   so shrinking a logo shows all of it rather than a cover crop of it. The image
-   sits under .post-hero-overlay, so the transform never drags the heading. */
+/* The image always covers the header. --img-focus (from image-focus) picks the
+   point that stays in view as the header changes shape, and the zoom magnifies
+   around that same point, so zooming in on faces keeps the faces. Both come
+   from _includes/image_frame.html. image-fit: contain (.is-contained) is the
+   logo case: the whole picture, padded clear of the heading, on the
+   image-background colour. The image sits under .post-hero-overlay, so the
+   transform never drags the heading. */
 .post-hero-img {
 	position: absolute;
 	inset: 0;
 	width: 100%;
 	height: 100%;
 	object-fit: cover;
-	object-position: center calc(50% + var(--hero-shift, 0px));
-	transform: scale(var(--hero-zoom, 1));
+	object-position: var(--img-focus, 50% 50%);
+	transform-origin: var(--img-focus, 50% 50%);
+	transform: scale(var(--img-zoom, 1));
 }
-.post-hero-img.is-contained { object-fit: contain; }
+.post-hero-img.is-contained {
+	object-fit: contain;
+	object-position: 50% 50%;
+	box-sizing: border-box;
+	padding: 1.5rem 1.5rem 9.5rem;
+	transform: none;
+}
 .post-hero-overlay {
 	position: absolute;
 	inset: 0;
@@ -476,7 +483,7 @@ h1, h2, h3, h4, h5 { font-family: 'Poppins', sans-serif; margin-bottom: 0; }
 	background-color: var(--nmf-primary);
 }
 .card-grid-item:hover { box-shadow: 0 14px 36px rgba(0,0,0,0.2); }
-/* --card-zoom and --card-shift come from _includes/card_image.html. The hover
+/* --img-focus and --img-zoom come from _includes/image_frame.html. The hover
    lift multiplies the zoom rather than replacing it, so a zoomed card still
    grows by the same 4% on hover. */
 .card-grid-item img {
@@ -486,12 +493,21 @@ h1, h2, h3, h4, h5 { font-family: 'Poppins', sans-serif; margin-bottom: 0; }
 	height: 100%;
 	display: block;
 	object-fit: cover;
-	object-position: center calc(50% + var(--card-shift, 0px));
-	transform: scale(var(--card-zoom, 1));
+	object-position: var(--img-focus, 50% 50%);
+	transform-origin: var(--img-focus, 50% 50%);
+	transform: scale(var(--img-zoom, 1));
 	transition: transform 0.35s ease;
 }
-.card-grid-item img.is-contained { object-fit: contain; }
-.card-grid-item:hover img { transform: scale(calc(var(--card-zoom, 1) * 1.04)); }
+/* image-fit: contain: the whole picture, padded clear of the title. */
+.card-grid-item img.is-contained {
+	object-fit: contain;
+	object-position: 50% 50%;
+	transform-origin: 50% 50%;
+	box-sizing: border-box;
+	padding: 1.25rem 1.5rem 6rem;
+}
+.card-grid-item--short img.is-contained { padding: 0.75rem 1.5rem 4.75rem; }
+.card-grid-item:hover img { transform: scale(calc(var(--img-zoom, 1) * 1.04)); }
 
 /* Bottom-anchored so the scrim grows with the text it holds: a title that wraps
    to three lines gets three lines' worth of dark background. The gradient stays

@@ -4,6 +4,7 @@ layout: generic_post
 title: "Referat Abelstipend 2025-2026"
 author: "John Aslak Wee Kleven (NTNU)"
 image: "/assets/images/abelstipend/kleven_picture_for_referat_1.jpg"
+image-focus: "50% 30%"
 ---
 
 Jeg går sisteåret på master i matematiske fag, studieretning algebra ved NTNU. Dette skoleåret skriver jeg min masteroppgave, veiledet av Petter A. Bergh.

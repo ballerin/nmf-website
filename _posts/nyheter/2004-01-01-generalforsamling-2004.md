@@ -4,9 +4,8 @@ title: "Innkalling til generalforsamling 2004"
 categories: [nyheter]
 author: NMF
 image: "/assets/images/nmf-bare-logo.svg"
+image-fit: contain
 image-background: "white"
-hero-zoom: 0.5
-card-zoom: 0.7
 ---
 
 **Tid**: 25. mars 2004, kl. 19.00

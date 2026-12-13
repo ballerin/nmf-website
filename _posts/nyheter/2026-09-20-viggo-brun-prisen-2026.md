@@ -10,8 +10,8 @@ citation: "his original and influential contributions to harmonic analysis, comp
 language: en
 citation_translation: "hans originale og innflytelsesrike bidrag til harmonisk analyse, kompleks analyse og tid-frekvens-analyse, særlig for hans arbeid med usikkerhetsprinsipper, fourierinterpolasjon, skarpe ulikheter for rom av analytiske funksjoner og gaborrammer."
 image: "/assets/images/viggo-brun-prisen/viggo-brun-prisen-wide-blue.svg"
+image-fit: contain
 image-background: "#cfd9c9"
-card-zoom: 0.8
 ---
 
 Aleksei Kulikov received his PhD from the Norwegian University of Science and Technology in 2022, under the supervision of Kristian Seip. In only a few years, he has produced a remarkable body of work spanning several areas of analysis. His research is united by a broad modern view of uncertainty principles: the study of how functions, signals, analytic objects, or quantum states may be localized, represented, or reconstructed.

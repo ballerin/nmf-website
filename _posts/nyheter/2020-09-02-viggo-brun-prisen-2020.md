@@ -9,8 +9,8 @@ language: en
 citation: "his deep and original contributions to algebraic geometry, especially to the theory for birational varieties of higher dimension and to questions concerning positivity and existence of cycles."
 citation_translation: "hans dype og originale bidrag til algebraisk geometri, særlig til teorien for birasjonale varieteter av høyere dimensjon og til spørsmål om positivitet og eksistens av sykler."
 image: "/assets/images/viggo-brun-prisen/viggo-brun-prisen-wide-blue.svg"
+image-fit: contain
 image-background: "#cfd9c9"
-card-zoom: 0.8
 ---
 
 John Christian Ottem (born 1985) is a Norwegian mathematician with a bachelor and a master degree from the University of Oslo. His PhD degree is from the University of Cambridge in 2013, where his advisor was Burt Totaro. Ottem held a post doc position at the University of Cambridge from 2013 to 2016. In 2016 he became an associate professor – and in 2019 a professor – at the University of Oslo.

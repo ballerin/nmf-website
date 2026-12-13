@@ -5,9 +5,8 @@ date: 2024-07-22 10:00:00 +0100
 categories: [nyheter]
 author: NMF
 image: "/assets/images/nmf-bare-logo.svg"
+image-fit: contain
 image-background: "white"
-hero-zoom: 0.5
-card-zoom: 0.7
 ---
 
 ## Årsmøte

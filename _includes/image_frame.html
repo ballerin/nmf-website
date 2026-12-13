@@ -1,0 +1,35 @@
+{%- comment -%}
+  Turns a post's framing front matter into inline custom properties, for the
+  <img> inside a hero or a card. Prints a style-attribute fragment such as
+  "--img-focus:50% 20%;--img-zoom:1.4;" (or nothing at all, for the defaults).
+  Shared by hero_image.html and card_image.html.
+
+  Parameters:
+    post    (required) the post whose front matter to read.
+    prefix  (required) "hero" or "card". "hero-focus" / "hero-zoom" (or the card
+            ones) win over the shared "image-focus" / "image-zoom".
+    focus, zoom  optional overrides from an include call.
+
+  image-focus  "x% y%": the point of the picture that must stay in view, as a
+               share of its width and height. 0% 0% is the top left corner,
+               50% 50% the centre (the default). Percentages mean the same on
+               every screen shape, so the crop follows the focus everywhere.
+  image-zoom   1 or more. Magnifies the picture around the focus point, so
+               zooming in on faces keeps the faces. Below 1 is treated as 1:
+               the frame is always filled.
+{%- endcomment -%}
+{%- assign p = include.prefix -%}
+{%- assign focus_key = p | append: "-focus" -%}
+{%- assign zoom_key = p | append: "-zoom" -%}
+{%- assign f = include.focus | default: include.post[focus_key] | default: include.post["image-focus"] -%}
+{%- assign z = include.zoom | default: include.post[zoom_key] | default: include.post["image-zoom"] -%}
+{%- if f -%}
+  {%- assign parts = f | append: "" | replace: "%", "" | split: " " -%}
+  {%- assign fx = parts[0] | default: "50" -%}
+  {%- assign fy = parts[1] | default: "50" -%}
+  --img-focus:{{ fx }}% {{ fy }}%;
+{%- endif -%}
+{%- if z -%}
+  {%- assign zn = z | plus: 0 -%}
+  {%- if zn > 1 -%}--img-zoom:{{ zn }};{%- endif -%}
+{%- endif -%}

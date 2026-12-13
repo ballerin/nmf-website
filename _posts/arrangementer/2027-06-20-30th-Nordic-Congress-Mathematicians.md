@@ -7,6 +7,7 @@ end-date: 2027-06-23
 author: "NMF"
 categories: [arrangement]
 image: "/assets/arrangementer/2027-06-20-30th-Nordic-Congress-Mathematicians/hof.jpg"
+image-focus: "50% 20%"
 ---
 
 Den 30. nordiske matematikerkongressen vil bli arrangert i Akureyri på Island av Det islandske matematiske selskap. Kongressen vil hedre minnet etter avdøde professor Sigurður Helgason, som ville ha fylt 100 år den 30. september 2027.

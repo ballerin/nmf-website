@@ -71,10 +71,10 @@ Link to another page on the site with a path starting from `/`, without the file
 
 **Tips for images:**
 - The path always starts with a `/assets/` — never `../` or `assets/…`
-- Use landscape images for best results
+- Use landscape images, at least about 1600 pixels wide, for best results. Small files look soft when enlarged to fill the top of a post
 - Put the file in the right folder first — see [Where images go](#where-images-go)
 - The `alt text` describes the image for screen readers and search engines
-- If the image has a **transparent background** (a logo, for example), the card behind it shows the NMF color — set `image-background` in the front matter to pick another color instead
+- A **logo** or an image with a **transparent background** should be shown whole, on a color of your choice: set `image-fit: contain` and `image-background` in the front matter. To choose which part of a photo stays in view, see [Framing the image](#framing-the-image-focus-and-zoom)
 
 ## Lists
 
@@ -243,9 +243,11 @@ Your Markdown content starts here…
 | `categories` | ✅ | Which listing page the post appears on. Must match the table above. |
 | `author` | — | Shown as the byline. `NMF` if it comes from the society. |
 | `image` | — | The large image at the top and on the card. Leave it out and the card has no picture. |
-| `image-background` | — | A color painted behind the image, both at the top of the post and on the card, for images with a transparent background (a logo, for example). Any CSS color works: `"#ffffff"`, `"white"`, `"#f5f5f5"`. Leave it out and the usual NMF color is used. |
-| `hero-zoom`, `hero-shift` | — | Adjust how the image is framed **at the top of the post**. See *Framing the image* below. |
-| `card-zoom`, `card-shift` | — | The same, for the image **on the listing card**. See *Framing the image* below. |
+| `image-focus` | `"50% 50%"` | The point of the picture that must stay in view (x% y%). See *Framing the image* below. |
+| `image-zoom` | `1` | Magnify the picture around the focus point. `1` or more. See *Framing the image* below. |
+| `image-fit` | — | `contain` shows a logo whole, with padding, instead of filling the frame. |
+| `image-background` | — | A color painted behind the image: for a logo (`image-fit: contain`) or an image with a transparent background. Any CSS color works: `"#ffffff"`, `"white"`, `"#f5f5f5"`. Leave it out and the usual NMF color is used. |
+| `hero-*`, `card-*` | — | `hero-focus`, `hero-zoom`, `hero-fit` and `card-focus`, `card-zoom`, `card-fit` override the shared `image-*` values for the top of the post or the listing card alone. |
 | `start-date`, `end-date` | events | When the event actually **happens** — this is what draws the date badge on event cards. For a one-day event, set both to the same day. |
 
 Note that `date` and `start-date` answer different questions. `date` is when you are announcing the event (on the website); `start-date` and `end-date` are when the event runs. If `start-date` and `end-date` are missing, then the website falls back on `date`. For a news article you only need `date`, as this is not an event.
@@ -327,42 +329,39 @@ Put the image file in the repository first, then reference it with a path starti
 
 News articles and events get **one folder per post**, named exactly after the post file (without the `.md`) — that keeps the images with the article they belong to and makes them easy to find and remove later. So a post at `_posts/arrangementer/2026-05-12-nasjonalt-matematikermote-2026.md` keeps its images in `assets/arrangementer/2026-05-12-nasjonalt-matematikermote-2026/`.
 
-## Framing the image (zoom and shift)
+## Framing the image (focus and zoom)
 
-By default the image fills its space, centred, and whatever does not fit is cut off. Most photographs look right that way and need nothing more. When the interesting part sits off to one side, or a logo comes out far too big, four optional fields let you adjust it.
-
-Picture it as a **window**: the image sits behind the page and carries on past the edges of the frame, and you are choosing how big it is and where it sits behind that window.
+The image always **fills** its frame, so there is never a white band or empty strip, on any screen. What you choose is *which part* of the picture stays in view. Most photographs look right with no fields at all. For a group photo where the faces would otherwise be cut off, set a focus.
 
 | Field | Default | What it does |
 |---|---|---|
-| `hero-zoom` | `1` | How big the image is at the top of the post. `1.4` moves in closer; `0.6` pulls back and shows more of the picture. |
-| `hero-shift` | `0` | Slides that image up or down, in pixels. `40` moves it **down**, so you see more of its top; `-40` moves it up. |
-| `card-zoom` | `1` | The same, for the image on the listing card. |
-| `card-shift` | `0` | The same, for the image on the listing card. |
+| `image-focus` | `"50% 50%"` | The point of the picture to keep in view, as a share of its width and height: `"0% 0%"` is the top-left corner, `"100% 100%"` the bottom-right. Faces near the top of a photo? `"50% 20%"`. |
+| `image-zoom` | `1` | Moves in closer, around the focus point. `1.4` is 40% closer. It cannot go below `1`. |
+| `image-fit` | — | Set `contain` for a logo: the whole picture is shown, with padding, on the `image-background` color. |
 
-The top of the post and the card are set separately on purpose. The one at the top is wide and short, the card is nearly square, so the same photograph usually wants different numbers in each. Set only the ones you need — leaving a field out is the same as setting it to its default.
+Because the focus is a percentage, it means the same thing on a phone, a tablet and a wide desktop. The picture is re-cropped around that point rather than slid by a fixed number of pixels, so one setting is right everywhere.
 
-**Zooming out below `1` shows colour around the edges**, because the image is no longer big enough to fill the frame. For a logo that is usually the point: pair it with `image-background` to choose that colour.
+The top of the post is wide and short, and the card is nearly square, so occasionally they want different framing. `hero-focus`, `hero-zoom`, `hero-fit` and `card-focus`, `card-zoom`, `card-fit` override the shared fields for just one of them. For example, the Riemann article fills the wide top with the picture but shows it whole on the card (`card-fit: contain`).
 
 ### Finding the right numbers
 
-There is no way to work these out on paper. Change a number, reload the page, look, repeat. Three things make that quicker:
+Change a number, reload the page, look. Three things make that quicker:
 
-- **Move in small steps.** `1.1`, `1.2`, `1.3`. Jumping straight to `3` rarely tells you anything useful.
-- **Get the zoom right first, then shift.** The right size often fixes the framing on its own.
-- **A shift can only move within what the image has to spare.** At `hero-zoom: 1` a wide photograph has very little spare height, so a large `hero-shift` simply pulls it off the edge and shows colour there. Zoom in a little first to give it room to move.
+- **Think in terms of the focus point.** Where is the subject — roughly how far across and down the picture? A face in the upper middle is about `"50% 25%"`.
+- **A wide, short frame shows only a slice.** At the top of a post the frame is about three times as wide as it is tall, so a tall portrait shows only a band of it. Put the eyes in the **upper half** of that band, clear of the title in the lower left: a *larger* y moves the picture up, a smaller one moves it down.
+- **Zoom last, and gently.** `1.1`, `1.2`, `1.3`. Zooming magnifies the focus point, so it keeps the faces in view.
 
-A worked example. A square logo at the top of a post comes out enormous, because the image is sized to fill a frame far wider than it is tall. Pull it back and give it a white backdrop:
+A logo, on the other hand, should be shown whole:
 
 ```yaml
 image: "/assets/images/nmf-bare-logo.svg"
+image-fit: contain
 image-background: "white"
-hero-zoom: 0.5
 ```
 
-That is `_posts/nyheter/2026-08-30-generalforsamling-10-09-2026.md` — copy from it if you are doing the same thing.
+That is `_posts/nyheter/2026-08-30-generalforsamling-10-09-2026.md` — copy from it if you are doing the same thing. A group photo is `_posts/nyheter/2026-07-27-EMS-valget-2026.md` (`image-focus: "50% 9%"`).
 
-**One caveat, and it mostly bites logos.** The zoom is measured against the size the image would have to be to fill the frame, and that size depends on how wide the browser window is. So a number that shows a whole logo on a phone will still clip it on a wide desktop screen, and a number that fits a desktop screen leaves it small on a phone. Check at both — drag the window narrow and wide — and settle on the compromise you prefer. For photographs this rarely matters, since a photograph is meant to be cropped.
+**Image size matters.** The picture is enlarged to fill the frame, so a small file looks soft. For the top of a post use an image at least about 1600 pixels wide.
 
 ## Tips
 

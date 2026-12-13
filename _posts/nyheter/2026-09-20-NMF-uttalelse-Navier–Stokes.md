@@ -5,6 +5,7 @@ date: 2026-09-20 12:00:00 +0100
 categories: [nyheter]
 author: NMF
 image: "/assets/nyheter/2026-09-20-NMF-uttalelse-Navier-Stokes/navier-stokes-light-master.png.webp"
+image-focus: "50% 45%"
 ---
 
 Med annonseringen av en avklaring av Navier Stokes-problemet støttet av agentisk AI ser vi konturene av en ny æra for matematisk forskning.  Dette er både spennende og utfordrende på en gang.  
