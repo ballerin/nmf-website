@@ -33,3 +33,8 @@ gem "wdm", "~> 0.1", :platforms => [:windows]
 gem "http_parser.rb", "~> 0.6.0", :platforms => [:jruby]
 
 gem "webrick", "~> 1.9"
+
+# Liquid 4 (used by Jekyll) requires bigdecimal, which Ruby 3.4+ no longer
+# bundles by default. Without this the Cloudflare build fails with
+# "cannot load such file -- bigdecimal".
+gem "bigdecimal"
