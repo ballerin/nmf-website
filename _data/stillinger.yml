@@ -11,6 +11,14 @@
 #   url: "https://www.jobbnorge.no/..."
 #   contact: "Name, e-mail"  # optional
 
+- id: "NO-0696"
+  title: "Stipendiat i matematikk - integrert ph.d.-program"
+  level: "phd"
+  institution: "Universitetet i Agder (UiA)"
+  department: "Fakultet for teknologi og realfag"
+  deadline: "2027-01-25"
+  url: "https://www.jobbnorge.no/ledige-stillinger/stilling/314089"
+
 - id: "NO-0695"
   title: "PhD Candidate in Quantum Mathematics"
   level: "phd"
