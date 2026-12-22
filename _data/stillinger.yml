@@ -11,6 +11,14 @@
 #   url: "https://www.jobbnorge.no/..."
 #   contact: "Name, e-mail"  # optional
 
+- id: "NO-0697"
+  title: "Researcher position in statistical mechanics of multiphase flow in porous media"
+  level: "researcher"
+  institution: "NTNU"
+  department: "Department of Mathematics"
+  deadline: "2027-01-24"
+  url: "https://arbeidsplassen.nav.no/stillinger/stilling/18b7755d-c5b7-4347-aadc-630594451fb7"
+
 - id: "NO-0696"
   title: "Stipendiat i matematikk - integrert ph.d.-program"
   level: "phd"
